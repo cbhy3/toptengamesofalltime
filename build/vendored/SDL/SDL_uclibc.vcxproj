@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{AB3B01E9-C707-36A1-8C7F-23876976C01D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>SDL_uclibc</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SDL_uclibc.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SDL_uclibc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SDL_uclibc.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SDL_uclibc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SDL_uclibc.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SDL_uclibc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SDL_uclibc.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SDL_uclibc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-debug\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USING_GENERATED_CONFIG_H;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;USING_GENERATED_CONFIG_H;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-debug\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-debug\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-release\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USING_GENERATED_CONFIG_H;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USING_GENERATED_CONFIG_H;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-release\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-release\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-minsizerel\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USING_GENERATED_CONFIG_H;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USING_GENERATED_CONFIG_H;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-minsizerel\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-minsizerel\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-relwithdebinfo\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USING_GENERATED_CONFIG_H;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USING_GENERATED_CONFIG_H;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-relwithdebinfo\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\include-config-relwithdebinfo\build_config;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Admin/CLionProjects/untitled/vendored/SDL/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Admin/CLionProjects/untitled -BC:/Users/Admin/CLionProjects/untitled/build --check-stamp-file C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Admin\CLionProjects\untitled\build\CMakeFiles\4.1.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\SDL_build_config.h.intermediate;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\git-data\grabRef.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\HEAD;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\refs\heads\main;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\3rdparty.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\FindLibUSB.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedEmscriptenCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedMSVCCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedNokiaNGageCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\SDL3Config.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\macros.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlchecks.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcommands.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcompilers.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcpu.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlmanpages.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlplatform.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_build_config.h.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_revision.h.cmake;D:\CMake\share\cmake-4.1\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;D:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePackageConfigHelpers.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseArguments.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckIncludeFile.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLanguage.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckStructHasMember.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSymbolExists.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;D:\CMake\share\cmake-4.1\Modules\FindGit.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;D:\CMake\share\cmake-4.1\Modules\FindPkgConfig.cmake;D:\CMake\share\cmake-4.1\Modules\GNUInstallDirs.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckFlagCommonConfig.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\WriteBasicConfigVersionFile.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Admin/CLionProjects/untitled/vendored/SDL/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Admin/CLionProjects/untitled -BC:/Users/Admin/CLionProjects/untitled/build --check-stamp-file C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Admin\CLionProjects\untitled\build\CMakeFiles\4.1.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\SDL_build_config.h.intermediate;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\git-data\grabRef.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\HEAD;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\refs\heads\main;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\3rdparty.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\FindLibUSB.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedEmscriptenCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedMSVCCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedNokiaNGageCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\SDL3Config.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\macros.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlchecks.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcommands.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcompilers.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcpu.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlmanpages.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlplatform.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_build_config.h.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_revision.h.cmake;D:\CMake\share\cmake-4.1\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;D:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePackageConfigHelpers.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseArguments.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckIncludeFile.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLanguage.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckStructHasMember.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSymbolExists.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;D:\CMake\share\cmake-4.1\Modules\FindGit.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;D:\CMake\share\cmake-4.1\Modules\FindPkgConfig.cmake;D:\CMake\share\cmake-4.1\Modules\GNUInstallDirs.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckFlagCommonConfig.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\WriteBasicConfigVersionFile.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Admin/CLionProjects/untitled/vendored/SDL/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Admin/CLionProjects/untitled -BC:/Users/Admin/CLionProjects/untitled/build --check-stamp-file C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Admin\CLionProjects\untitled\build\CMakeFiles\4.1.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\SDL_build_config.h.intermediate;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\git-data\grabRef.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\HEAD;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\refs\heads\main;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\3rdparty.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\FindLibUSB.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedEmscriptenCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedMSVCCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedNokiaNGageCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\SDL3Config.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\macros.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlchecks.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcommands.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcompilers.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcpu.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlmanpages.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlplatform.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_build_config.h.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_revision.h.cmake;D:\CMake\share\cmake-4.1\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;D:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePackageConfigHelpers.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseArguments.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckIncludeFile.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLanguage.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckStructHasMember.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSymbolExists.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;D:\CMake\share\cmake-4.1\Modules\FindGit.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;D:\CMake\share\cmake-4.1\Modules\FindPkgConfig.cmake;D:\CMake\share\cmake-4.1\Modules\GNUInstallDirs.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckFlagCommonConfig.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\WriteBasicConfigVersionFile.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Admin/CLionProjects/untitled/vendored/SDL/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Admin/CLionProjects/untitled -BC:/Users/Admin/CLionProjects/untitled/build --check-stamp-file C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Admin\CLionProjects\untitled\build\CMakeFiles\4.1.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\SDL_build_config.h.intermediate;C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\git-data\grabRef.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\HEAD;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\.git\refs\heads\main;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\3rdparty.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\FindLibUSB.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\GetGitRevisionDescription.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedEmscriptenCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedMSVCCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\PreseedNokiaNGageCache.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\SDL3Config.cmake.in;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\macros.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlchecks.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcommands.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcompilers.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlcpu.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlmanpages.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\cmake\sdlplatform.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_build_config.h.cmake;C:\Users\Admin\CLionProjects\untitled\vendored\SDL\include\build_config\SDL_revision.h.cmake;D:\CMake\share\cmake-4.1\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;D:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;D:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePackageConfigHelpers.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseArguments.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;D:\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckIncludeFile.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLanguage.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;D:\CMake\share\cmake-4.1\Modules\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\CheckStructHasMember.cmake;D:\CMake\share\cmake-4.1\Modules\CheckSymbolExists.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;D:\CMake\share\cmake-4.1\Modules\FindGit.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;D:\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;D:\CMake\share\cmake-4.1\Modules\FindPkgConfig.cmake;D:\CMake\share\cmake-4.1\Modules\GNUInstallDirs.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckCompilerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckFlagCommonConfig.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckLinkerFlag.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;D:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;D:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;D:\CMake\share\cmake-4.1\Modules\WriteBasicConfigVersionFile.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Admin\CLionProjects\untitled\build\vendored\SDL\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_atan2.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_exp.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_fmod.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_log.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_log10.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_pow.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_rem_pio2.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\e_sqrt.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\k_cos.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\k_rem_pio2.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\k_sin.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\k_tan.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_atan.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_copysign.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_cos.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_fabs.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_floor.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_isinf.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_isinff.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_isnan.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_isnanf.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_modf.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_scalbn.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_sin.c" />
+    <ClCompile Include="C:\Users\Admin\CLionProjects\untitled\vendored\SDL\src\libm\s_tan.c" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Admin\CLionProjects\untitled\build\ZERO_CHECK.vcxproj">
+      <Project>{9F90D8F6-0442-371C-89F5-F6D8838571DB}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

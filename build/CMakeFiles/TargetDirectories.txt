@@ -1,0 +1,7 @@
+C:/Users/Admin/CLionProjects/untitled/build/CMakeFiles/untitled.dir
+C:/Users/Admin/CLionProjects/untitled/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/CLionProjects/untitled/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/SDL3-shared.dir
+C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/SDL3_test.dir
+C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/SDL_uclibc.dir
+C:/Users/Admin/CLionProjects/untitled/build/vendored/SDL/CMakeFiles/ALL_BUILD.dir

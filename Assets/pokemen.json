@@ -1,0 +1,49 @@
+{
+  "1":
+  {
+    "name" : "doctor handsome",
+    "sprite" : "doctor_handsome.bmp",
+    "health" : 100,
+    "attack": 100,
+    "defense" : 100,
+    "speed" : 80,
+    "effect": "poison",
+    "effect_category": "debuff"
+  },
+  "2":
+  {
+    "name" : "the mogger",
+    "sprite" : "mogger.bmp",
+    "health" : 75,
+    "attack": 150,
+    "defense" : 35,
+    "speed" : 100,
+    "effect": "strength",
+    "effect_category" : "buff"
+  },
+  "3":
+  {
+    "name" : "rat",
+    "sprite" : "rat.bmp",
+    "health" : 200,
+    "attack": 50,
+    "defense" : 150,
+    "speed" : 20,
+    "effect": "healing",
+    "effect_category" : "buff"
+  },
+  "4":
+  {
+    "name" : "edp445",
+    "sprite" : "edp.bmp",
+    "health" : 300,
+    "attack": 75,
+    "defense" : 100,
+    "speed" : 30,
+    "effect": "slowness",
+    "effect_category" : "debuff"
+  }
+
+
+
+}

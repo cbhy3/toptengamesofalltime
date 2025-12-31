@@ -1,0 +1,44 @@
+{
+  "Test_Map": {
+  "file_name": "map.bmp",
+  "map_w": 800,
+  "map_h": 600
+},
+  "Test2": {
+    "file_name" : "map_2.bmp",
+    "map_w": 800,
+    "map_h" : 600,
+    "borders": {
+      "1" : {
+        "start_x": 490,
+        "start_y": 20,
+        "end_x": 740,
+        "end_y": 130
+      },
+      "2" : {
+        "start_x": 50,
+        "start_y": 460,
+        "end_x": 250,
+        "end_y": 570
+      },
+      "3": {
+        "start_x": 530,
+        "start_y": 480,
+        "end_x": 750,
+        "end_y": 580
+      }
+    },
+    "npc": {
+      "big_man": {
+        "sprite": "sprite.bmp",
+        "pos_x": 400,
+        "pos_y": 400,
+        "interaction": {
+          "dialog": "Hey, this is a test dialog. Anyhow, let's have a battle to test out the interaction mechanics. Cool, right?",
+          "battle": true,
+          "pokemen_id": "2"
+        }
+      }
+    }
+  }
+}

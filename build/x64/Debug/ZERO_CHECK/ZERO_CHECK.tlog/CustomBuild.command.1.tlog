@@ -1,0 +1,10 @@
+^C:\USERS\ADMIN\CLIONPROJECTS\UNTITLED\BUILD\CMAKEFILES\D312DD0A7187B1BAB018F5713319DA85\GENERATE.STAMP.RULE
+setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Admin/CLionProjects/untitled -BC:/Users/Admin/CLionProjects/untitled/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Admin/CLionProjects/untitled/build/untitled.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
